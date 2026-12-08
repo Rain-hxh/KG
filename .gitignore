@@ -1,0 +1,14 @@
+.idea/
+.agents/
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.env
+.env.*
+!.env.example
+!.env.template
+/ailitchi-knowledge/backend/app/modules/*.zip
+/ailitchi-knowledge/docs/deployment/server-deploy.md
+/ailitchi-knowledge/docs/方案B修改.patch
+/handover-docs/*.docx
